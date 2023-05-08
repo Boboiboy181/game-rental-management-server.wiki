@@ -13,7 +13,8 @@
 ## **2. Ứng dụng quản lý người dùng là chủ cửa hàng.**
 ### **User story:**
 * Với tư cách là chủ cửa hàng, tôi muốn ứng dụng có các tính năng bảo mật và chỉ có mình chủ cửa hàng có thể truy cập vào ứng dụng
-* Với tư cách là chủ cửa hàng, tôi muốn theo dõi thông tin khách hàng, thông tin sản phẩm, cũng như các sản phẩm đang được cho thuê để tiện theo dõi và quản lý
+* Với tư cách là chủ cửa hàng, tôi muốn theo dõi và quản lý về thông tin khách hàng 
+* Với tư cách là chủ cửa hàng, tôi muốn theo dõi, quản lý về thông tin sản phẩm, kho sản phẩm cũng như các sản phẩm đang được cho thuê 
 * Với tư cách là chủ cửa hàng, tôi muốn có thể dễ dàng tính toán hóa đơn, xử lý các phát sinh trong việc mượn trả
 * Với tư cách là chủ cửa hàng, tôi muốn xem và quản lý số điểm đổi thưởng của khách hàng sau mỗi lần mua và từ đó có thể đưa ra các voucher hợp lý
 * Với tư cách là chủ cửa hàng, tôi muốn cửa hàng của tôi có gói thuê theo tháng, khi mà người dùng đăng ký theo gói đó, thì khi mà người dùng đăng ký gói thuê đó, họ có thể thuê các game có trong gói thuê đó
