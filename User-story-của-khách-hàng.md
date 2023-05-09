@@ -1,0 +1,1 @@
+## 3.1 Với tư cách là khách hàng, tôi muốn có thể đặt trước các sản phẩm để tiện cho việc thuê.
