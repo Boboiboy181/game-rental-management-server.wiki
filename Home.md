@@ -26,4 +26,4 @@
 * Với tư cách là khách hàng, tôi muốn xem các sản phẩm đang có của cửa hàng
 * Với tư cách là khách hàng, tôi muốn xem mô tả cụ thể về sản phẩm và giá tiền thuê của đĩa game ứng với số ngày thuê
 * Với tư cách là khách hàng, tôi muốn đặt trước sản phẩm để tôi có thể tới và thuê sau
-* Với tư cách khách hàng, tôi muốn xem lịch sử giao dịch và điểm thưởng tích lũy của tôi
+* Với tư cách là khách hàng, tôi muốn xem lịch sử giao dịch và điểm thưởng tích lũy của tôi
