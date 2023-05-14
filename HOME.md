@@ -66,5 +66,24 @@
 
 ## Chương 4. Quá trình làm việc
 * [**4.1 Phân chia công việc**]()
-* [**4.2 Nội dung họp nhóm**]()
+* [**4.2 Nội dung họp nhóm**]()    
+
+| Buổi họp | Thời gian   | Nội dung                                                                                                                                                                      |
+|----------|-------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **1.**   | **21/04/2023**  | - Thống nhất đề tài đồ án, suy nghĩ các hướng đi và vấn đề có thể xảy ra khi làm đồ án, phân chia công việc – ai làm Front-end và ai làm Back-end.                                    |
+|          |             | - Đề xuất các milestone cho đồ án và các issue.                                                                                                                              |
+| **2.**           | **28/04/2023**  | - Chỉnh sửa lại các milestone cho hợp lí.                                                                                                                                     |
+|          |             | - Thảo luận về các yêu cầu đối với phần mềm, các lưu ý cũng như đạt được thống nhất chung đối với yêu cầu của phần mềm.                                                          |
+|          |             | - Đưa ra gợi ý về các kiến thức mà đội Front-end và Back-end nên học cũng như chốt lại các thư viện, ngôn ngữ hay công nghệ mà cả nhóm cùng sử dụng.                           |
+| **3.**           | **05/05/2023**  | - Tiếp tục thảo luận về những gì mà hai bên Front-end và Back-end đã học được cùng với đó là những điều cần lưu ý khi học.                                                      |
+|          |             | - Thống nhất về giao diện quản lí, những trường thông tin nào là cần thiết, tạo form đăng nhập, đăng ký đơn giản.                                                              |
+|          |             | - Sau khi thảo luận, nhóm đã thống nhất được trường thông tin cho user và product.                                                                                           |
+|          |             | - Tạo repo github, link to project, các thành viên trong nhóm phải đảm bảo rằng đã kết nối git với github thành công, thành thạo việc sử dụng git như git init, git clone, git add, v.v để làm việc. |
+|          |             | - Thống nhất về flow làm việc, sprint cũng như milestone.                                                                                                                    
+| **4.**           | **08/05/2023**  | - Chỉnh sửa wiki, đề xuất cũng như thống nhất các user story cần thiết đối với phần mềm.                                                                                     |
+|          |             | - Phân chia công việc dựa trên các user story đã thống nhất, yêu cầu tối thiểu đối với mỗi user story là 3 yêu cầu chức năng/user story.                                      |
+|          |             | - Mỗi yêu cầu chức năng phải đảm bảo đủ các phần giới thiệu, dữ liệu đưa vào, xử lí.                                                                                        |
+|          |             | - Nếu có giao diện của chức năng hay kết quả, DFD thì càng tốt.                                                   |
+| **5.**           | **12/05/2023**  | - Báo cáo tiến độ làm việc của từng thành viên trong nhóm, đốc thúc hoàn thành những phần còn dang dở, chỉnh sửa và thống nhất database sau quá trình làm việc.             |
+|          |             | - Yêu cầu các thành viên chèn các giao diện chức năng, DFD vào các mục yêu cầu chức năng nếu thấy cần thiết.      |
 
