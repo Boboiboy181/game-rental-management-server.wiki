@@ -1,1 +1,57 @@
-Welcome to the game-rental-management-server wiki!
+# Mục lục
+
+## Chương 1. Giới thiệu chung
+* [**1.1 Mục đích**](https://github.com/Boboiboy181/game-rental-management-server/wiki/1.-Gi%E1%BB%9Bi-thi%E1%BB%87u-chung#11-m%E1%BB%A5c-%C4%91%C3%ADch)
+* [**1.2 Mô tả chung về tài liệu**](https://github.com/Boboiboy181/game-rental-management-server/wiki/1.-Gi%E1%BB%9Bi-thi%E1%BB%87u-chung#11-m%E1%BB%A5c-%C4%91%C3%ADch)
+* [**1.3 Thành viên thực hiện đồ án**](https://github.com/Boboiboy181/game-rental-management-server/wiki/1.-Gi%E1%BB%9Bi-thi%E1%BB%87u-chung#13-th%C3%A0nh-vi%C3%AAn)
+* [**1.4 Tóm tắt về đồ án**](https://github.com/Boboiboy181/game-rental-management-server/wiki/1.-Gi%E1%BB%9Bi-thi%E1%BB%87u-chung#14-t%C3%B3m-t%E1%BA%AFt-v%E1%BB%81-%C4%91%E1%BB%93-%C3%A1n)
+  * 1.4.1 Ứng dụng quản lý cửa hàng cho thuê video game
+  * 1.4.2 Website thương mại điện tử của cửa hàng
+
+## Chương 2. Ứng dụng quản lý cửa hàng cho thuê video game
+* **2.1 Với tư cách là chủ cửa hàng, tôi muốn ứng dụng có các tính năng bảo mật và chỉ có mình chủ cửa hàng có thể truy cập vào ứng dụng**
+  * 2.1.1 Yêu cầu chức năng 1
+  * 2.1.2 Yêu cầu chức năng 2
+
+* **2.2 Với tư cách là chủ cửa hàng, tôi muốn theo dõi và quản lý về thông tin khách hàng**
+
+* **2.3 Với tư cách là chủ cửa hàng, tôi muốn theo dõi, quản lý về thông tin sản phẩm, kho sản phẩm cũng như các sản phẩm đang được cho thuê**
+
+* **2.4 Với tư cách là chủ cửa hàng, tôi muốn có thể dễ dàng tính toán hóa đơn, xử lý các phát sinh trong việc mượn trả**
+  * [**2.4.1 Yêu cầu chức năng 1: Tạo phiếu thuê**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.1-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-1)
+  * [**2.4.2 Yêu cầu chức năng 2: Chỉnh sửa phiếu thuê**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.2-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-2)
+  * [**2.4.3 Yêu cầu chức năng 3: Xóa phiếu thuê**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.3.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-3)
+  * [**2.4.4 Yêu cầu chức năng 4: Tạo phiếu trả**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.4.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-4)
+  * [**2.4.5 Yêu cầu chức năng 5: Chỉnh sửa phiếu trả**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.5.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-5)
+  * [**2.4.6 Yêu cầu chức năng 6: Xóa phiếu trả**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.6.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-6)
+  * [**2.4.7 Yêu cầu chức năng 7: Tính toán tự động**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.7-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-7)
+  * [**2.4.8 Yêu cầu chức năng 8: Xem thông tin đặt trước sản phẩm**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.8.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-8)
+  * [**2.4.9 Yêu cầu chức năng 9: Chức năng theo dõi phiếu thuê**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.9.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-9)
+  * [**2.4.10 Yêu cầu chức năng 10: Chức năng theo dõi phiếu trả**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.10-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-10)
+  * [**2.4.11 Yêu cầu chức năng 11: Chức năng theo dõi hóa đơn**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.11.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-11)
+  * [**2.4.12 Yêu cầu chức năng 12: Tạo hóa đơn**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.12-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-12)
+  * [**2.4.13 Yêu cầu chức năng 13: Chỉnh sửa hóa đơn**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.13--Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-13)
+  * [**2.4.14 Yêu cầu chức năng 14: Xóa hóa đơn**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.14-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-14)
+  * [**2.4.15 Yêu cầu chức năng 15: Xem chi tiết hóa đơn**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.15-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-15)
+  
+* **2.5 Với tư cách là chủ cửa hàng, tôi muốn xem và quản lý số điểm đổi thưởng của khách hàng sau mỗi lần mua và từ đó có thể đưa ra các voucher hợp lý**
+
+* **2.6 Với tư cách là chủ cửa hàng, tôi muốn cửa hàng của tôi có gói thuê theo tháng, khi mà người dùng đăng ký theo gói đó, thì khi mà người dùng đăng ký gói thuê đó, họ có thể thuê các game có trong gói thuê đó**
+  * [**2.6.1 Yêu cầu chức năng 1: Chức năng quản lý gói thuê theo tháng**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.6.1.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-1)
+  * [**2.6.2 Yêu cầu chức năng 2: Chức năng quản lý người dùng đăng ký gói thuê theo tháng**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.6.2.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-2)
+  * [**2.6.3 Yêu cầu chức năng 3: Chức năng cho người dùng đăng ký gói thuê theo tháng**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.6.3.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-3)
+  * [**2.6.4 Yêu cầu chức năng 4: Chức năng cho phép khách hàng thuê các game có trong gói thuê**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.6.4.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-4)
+
+*  **2.7 Với tư cách là chủ cửa hàng, tôi muốn xem các báo cáo doanh thu hàng tháng, xem thống kê khách hàng, xem thống kê về game được thuê nhiều nhất**
+
+## Chương 3. Website thương mại điện tử của cửa hàng
+* **Với tư cách là khách hàng, tôi muốn có thể lưu thông tin hồ sơ của tôi tại cửa hàng**
+* **Với tư cách là khách hàng, tôi muốn xem các sản phẩm đang có, xem chi tiết mô tả các sản phẩm**
+* **Với tư cách là khách hàng, tôi muốn có chức năng để đặt trước sản phẩm tại website để tôi có thể đến cửa hàng lấy thuê sau và xem các phương thức thanh toán mà cửa hàng hỗ trợ**
+* **Với tư cách là khách hàng, tôi muốn có chức năng liên lạc với nhân viên hỗ trợ khi cần thiết**
+* **Với tư cách là khách hàng, tôi muốn xem lịch sử giao dịch và điểm thưởng tích lũy của tôi**
+
+## Chương 4. Quá trình làm việc
+* [**4.1 Phân chia công việc**]()
+* [**4.2 Nội dung họp nhóm**]()
+
