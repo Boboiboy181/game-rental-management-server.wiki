@@ -1,4 +1,10 @@
 ## 4.1 Phân chia công việc
+| STT |         Tên        |    MSSV    |   Vai trò  |                        Wiki                         |
+|:---:|:------------------|:---------:|:----------:|:-------------------------------------------------:|
+|  1  |   Đoàn Văn Anh Hiển  |  21520227 |   Back-end | **2.1, 2.2, 2.3, 2.5** |
+|  2  |      Đào Gia Hải      |  21520806 |   Back-end |   **2.4, 2.6**   |
+|  3  |    Hoàng Minh Hưng    |  21520877 | Front-end | **2.7, 3.1, 3.2**  |
+|  4  |    Trần Khôi Nguyên   |  21521207 | Front-end | **3.3, 3.4, 3.5** |
 
 ## 4.2 Nội dung họp nhóm
 | Buổi họp | Thời gian   | Nội dung                                                                                                                                                                      |
