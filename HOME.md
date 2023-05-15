@@ -5,8 +5,8 @@
 * [**1.2 Mô tả chung về tài liệu**](https://github.com/Boboiboy181/game-rental-management-server/wiki/1.-Gi%E1%BB%9Bi-thi%E1%BB%87u-chung#11-m%E1%BB%A5c-%C4%91%C3%ADch)
 * [**1.3 Thành viên thực hiện đồ án**](https://github.com/Boboiboy181/game-rental-management-server/wiki/1.-Gi%E1%BB%9Bi-thi%E1%BB%87u-chung#13-th%C3%A0nh-vi%C3%AAn)
 * [**1.4 Tóm tắt về đồ án**](https://github.com/Boboiboy181/game-rental-management-server/wiki/1.-Gi%E1%BB%9Bi-thi%E1%BB%87u-chung#14-t%C3%B3m-t%E1%BA%AFt-v%E1%BB%81-%C4%91%E1%BB%93-%C3%A1n)
-  * 1.4.1 Ứng dụng quản lý cửa hàng cho thuê video game
-  * 1.4.2 Website thương mại điện tử của cửa hàng
+  * [**1.4.1 Ứng dụng quản lý cửa hàng cho thuê video game**](https://github.com/Boboiboy181/game-rental-management-server/wiki/1.-Gi%E1%BB%9Bi-thi%E1%BB%87u-chung#141-%E1%BB%A9ng-d%E1%BB%A5ng-qu%E1%BA%A3n-l%C3%BD-c%E1%BB%ADa-h%C3%A0ng-cho-thu%C3%AA-video-game)
+  * [**1.4.2 Website thương mại điện tử của cửa hàng**](https://github.com/Boboiboy181/game-rental-management-server/wiki/1.-Gi%E1%BB%9Bi-thi%E1%BB%87u-chung#142-website-th%C6%B0%C6%A1ng-m%E1%BA%A1i-%C4%91i%E1%BB%87n-t%E1%BB%AD-c%E1%BB%A7a-c%E1%BB%ADa-h%C3%A0ng)
 
 ## Chương 2. Ứng dụng quản lý cửa hàng cho thuê video game
 * **2.1 Với tư cách là chủ cửa hàng, tôi muốn ứng dụng có các tính năng bảo mật và chỉ có mình chủ cửa hàng có thể truy cập vào ứng dụng**
@@ -53,11 +53,11 @@
   * [**2.6.3 Yêu cầu chức năng 3: Chức năng cho người dùng đăng ký gói thuê theo tháng**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.6.3.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-3)
   * [**2.6.4 Yêu cầu chức năng 4: Chức năng cho phép khách hàng thuê các game có trong gói thuê**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.6.4.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-4)     
 *  **2.7 Với tư cách là chủ cửa hàng, tôi muốn xem các báo cáo doanh thu hàng tháng, xem thống kê khách hàng, xem thống kê về game được thuê nhiều nhất.**
-  * [**2.7.1 Yêu cầu chức năng 1; Với tư cách là chủ cửa hàng, tôi muốn khi tôi truy cập vào hệ thống, tôi có thể chọn xem báo cáo doanh thu hàng tháng.**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.7.1-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-1)
-  * [**2.7.2 Yêu cầu chức năng 2: Với tư cách là chủ cửa hàng, tôi muốn tôi có thể xem thống kê khách hàng.**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.7.2-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-2)
-  * [**2.7.3 Yêu cầu chức năng 3: Với tư cách là chủ cửa hàng. tôi muốn tôi có thể chọn xem thống kê về game được thuê nhiều nhất.**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.7.3-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-3)
-  * [**2.7.4 Yêu cầu chức năng 4: Với tư cách là chủ cửa hàng, tôi muốn có thể xuất báo cáo doanh thu hàng tháng, thống kê khách hàng và thống kê về game được thuê nhiều nhất dưới dạng tệp tin (ví dụ: PDF, CSV) để tải về hoặc in ra.**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.7.4-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-4)
-  * [**2.7.5 Yêu cầu chức năng: Với tư cách là chủ cửa hàng, tôi muốn các chức năng xem báo cáo doanh thu hàng tháng, thống kê khách hàng và thống kê về game được thuê nhiều nhất phải được bảo mật và chỉ dành riêng cho chủ cửa hàng.**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.7.5-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-5)
+   * [**2.7.1 Yêu cầu chức năng 1; Với tư cách là chủ cửa hàng, tôi muốn khi tôi truy cập vào hệ thống, tôi có thể chọn xem báo cáo doanh thu hàng tháng.**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.7.1-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-1)
+   * [**2.7.2 Yêu cầu chức năng 2: Với tư cách là chủ cửa hàng, tôi muốn tôi có thể xem thống kê khách hàng.**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.7.2-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-2)
+   * [**2.7.3 Yêu cầu chức năng 3: Với tư cách là chủ cửa hàng. tôi muốn tôi có thể chọn xem thống kê về game được thuê nhiều nhất.**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.7.3-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-3)
+   * [**2.7.4 Yêu cầu chức năng 4: Với tư cách là chủ cửa hàng, tôi muốn có thể xuất báo cáo doanh thu hàng tháng, thống kê khách hàng và thống kê về game được thuê nhiều nhất dưới dạng tệp tin (ví dụ: PDF, CSV) để tải về hoặc in ra.**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.7.4-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-4)
+   * [**2.7.5 Yêu cầu chức năng: Với tư cách là chủ cửa hàng, tôi muốn các chức năng xem báo cáo doanh thu hàng tháng, thống kê khách hàng và thống kê về game được thuê nhiều nhất phải được bảo mật và chỉ dành riêng cho chủ cửa hàng.**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.7.5-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-5)
 
 ## Chương 3. Website thương mại điện tử của cửa hàng
 * **3.1 Với tư cách là khách hàng, tôi muốn có thể lưu thông tin hồ sơ của tôi tại cửa hàng: đăng nhập, đăng ký, quản lý, theo dõi đơn đặt trước.**   
@@ -70,31 +70,12 @@
     *   [**3.2.3 Yêu cầu chức năng 3: Khách hàng có thể xem thông tin chi tiết về sản phẩm bằng cách nhấp vào tên hoặc hình ảnh của sản phẩm trong danh sách.**](https://github.com/Boboiboy181/game-rental-management-server/wiki/3.2.3-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-3)   
     *   [**3.2.4 Yêu cầu chức năng 4: Khách hàng có thể tìm kiếm sản phẩm bằng cách nhập từ khóa.**](https://github.com/Boboiboy181/game-rental-management-server/wiki/3.2.4-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-4)   
     *   [**3.2.5 Yêu cầu chức năng 5: Khách hàng có thể xem số lượng sản phẩm có sẵn.**](https://github.com/Boboiboy181/game-rental-management-server/wiki/3.2.5-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-5)   
-    *   [3.2.6 Yêu cầu chức năng 6: Tích hợp chức năng yêu thích (thêm vào giỏ hàng).](https://github.com/Boboiboy181/game-rental-management-server/wiki/3.2.6-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-6)   
-* **Với tư cách là khách hàng, tôi muốn có chức năng để đặt trước sản phẩm tại website để tôi có thể đến cửa hàng lấy thuê sau và xem các phương thức thanh toán mà cửa hàng hỗ trợ**
-* **Với tư cách là khách hàng, tôi muốn có chức năng liên lạc với nhân viên hỗ trợ khi cần thiết**
-* **Với tư cách là khách hàng, tôi muốn xem lịch sử giao dịch và điểm thưởng tích lũy của tôi**
+    *   [**3.2.6 Yêu cầu chức năng 6: Tích hợp chức năng yêu thích (thêm vào giỏ hàng).**](https://github.com/Boboiboy181/game-rental-management-server/wiki/3.2.6-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-6)   
+
+* **3.3 Với tư cách là khách hàng, tôi muốn có chức năng để đặt trước sản phẩm tại website để tôi có thể đến cửa hàng lấy thuê sau và xem các phương thức thanh toán mà cửa hàng hỗ trợ**
+* **3.4 Với tư cách là khách hàng, tôi muốn có chức năng liên lạc với nhân viên hỗ trợ khi cần thiết**
+* **3.5 Với tư cách là khách hàng, tôi muốn xem lịch sử giao dịch và điểm thưởng tích lũy của tôi**
 
 ## Chương 4. Quá trình làm việc
-* [**4.1 Phân chia công việc**]()
-* [**4.2 Nội dung họp nhóm**]()    
-
-| Buổi họp | Thời gian   | Nội dung                                                                                                                                                                      |
-|----------|-------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **1.**   | **21/04/2023**  | - Thống nhất đề tài đồ án, suy nghĩ các hướng đi và vấn đề có thể xảy ra khi làm đồ án, phân chia công việc – ai làm Front-end và ai làm Back-end.                                    |
-|          |             | - Đề xuất các milestone cho đồ án và các issue.                                                                                                                              |
-| **2.**           | **28/04/2023**  | - Chỉnh sửa lại các milestone cho hợp lí.                                                                                                                                     |
-|          |             | - Thảo luận về các yêu cầu đối với phần mềm, các lưu ý cũng như đạt được thống nhất chung đối với yêu cầu của phần mềm.                                                          |
-|          |             | - Đưa ra gợi ý về các kiến thức mà đội Front-end và Back-end nên học cũng như chốt lại các thư viện, ngôn ngữ hay công nghệ mà cả nhóm cùng sử dụng.                           |
-| **3.**           | **05/05/2023**  | - Tiếp tục thảo luận về những gì mà hai bên Front-end và Back-end đã học được cùng với đó là những điều cần lưu ý khi học.                                                      |
-|          |             | - Thống nhất về giao diện quản lí, những trường thông tin nào là cần thiết, tạo form đăng nhập, đăng ký đơn giản.                                                              |
-|          |             | - Sau khi thảo luận, nhóm đã thống nhất được trường thông tin cho user và product.                                                                                           |
-|          |             | - Tạo repo github, link to project, các thành viên trong nhóm phải đảm bảo rằng đã kết nối git với github thành công, thành thạo việc sử dụng git như git init, git clone, git add, v.v để làm việc. |
-|          |             | - Thống nhất về flow làm việc, sprint cũng như milestone.                                                                                                                    
-| **4.**           | **08/05/2023**  | - Chỉnh sửa wiki, đề xuất cũng như thống nhất các user story cần thiết đối với phần mềm.                                                                                     |
-|          |             | - Phân chia công việc dựa trên các user story đã thống nhất, yêu cầu tối thiểu đối với mỗi user story là 3 yêu cầu chức năng/user story.                                      |
-|          |             | - Mỗi yêu cầu chức năng phải đảm bảo đủ các phần giới thiệu, dữ liệu đưa vào, xử lí.                                                                                        |
-|          |             | - Nếu có giao diện của chức năng hay kết quả, DFD thì càng tốt.                                                   |
-| **5.**           | **12/05/2023**  | - Báo cáo tiến độ làm việc của từng thành viên trong nhóm, đốc thúc hoàn thành những phần còn dang dở, chỉnh sửa và thống nhất database sau quá trình làm việc.             |
-|          |             | - Yêu cầu các thành viên chèn các giao diện chức năng, DFD vào các mục yêu cầu chức năng nếu thấy cần thiết.      |
-
+* [**4.1 Phân chia công việc**](https://github.com/Boboiboy181/game-rental-management-server/wiki/Ch%C6%B0%C6%A1ng-4.-Qu%C3%A1-tr%C3%ACnh-l%C3%A0m-vi%E1%BB%87c#41-ph%C3%A2n-chia-c%C3%B4ng-vi%E1%BB%87c)
+* [**4.2 Nội dung họp nhóm**](https://github.com/Boboiboy181/game-rental-management-server/wiki/1.-Gi%E1%BB%9Bi-thi%E1%BB%87u-chung#142-website-th%C6%B0%C6%A1ng-m%E1%BA%A1i-%C4%91i%E1%BB%87n-t%E1%BB%AD-c%E1%BB%A7a-c%E1%BB%ADa-h%C3%A0ng)    
