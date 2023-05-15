@@ -78,4 +78,4 @@
 
 ## Chương 4. Quá trình làm việc
 * [**4.1 Phân chia công việc**](https://github.com/Boboiboy181/game-rental-management-server/wiki/Ch%C6%B0%C6%A1ng-4.-Qu%C3%A1-tr%C3%ACnh-l%C3%A0m-vi%E1%BB%87c#41-ph%C3%A2n-chia-c%C3%B4ng-vi%E1%BB%87c)
-* [**4.2 Nội dung họp nhóm**](https://github.com/Boboiboy181/game-rental-management-server/wiki/1.-Gi%E1%BB%9Bi-thi%E1%BB%87u-chung#142-website-th%C6%B0%C6%A1ng-m%E1%BA%A1i-%C4%91i%E1%BB%87n-t%E1%BB%AD-c%E1%BB%A7a-c%E1%BB%ADa-h%C3%A0ng)    
+* [**4.2 Nội dung họp nhóm**](https://github.com/Boboiboy181/game-rental-management-server/wiki/Ch%C6%B0%C6%A1ng-4.-Qu%C3%A1-tr%C3%ACnh-l%C3%A0m-vi%E1%BB%87c#42-n%E1%BB%99i-dung-h%E1%BB%8Dp-nh%C3%B3m)    
