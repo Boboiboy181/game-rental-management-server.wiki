@@ -25,4 +25,17 @@
 |          |             | - Nếu có giao diện của chức năng hay kết quả, DFD thì càng tốt.                                                   |
 | **5.**           | **12/05/2023**  | - Báo cáo tiến độ làm việc của từng thành viên trong nhóm, đốc thúc hoàn thành những phần còn dang dở, chỉnh sửa và thống nhất database sau quá trình làm việc.             |
 |          |             | - Yêu cầu các thành viên chèn các giao diện chức năng, DFD vào các mục yêu cầu chức năng nếu thấy cần thiết.      |
+| **6.**           | **14/05/2023**  | - Kiểm tra tiến độ làm việc trên wiki, chỉnh sửa lại bố cục cho phù hợp với bố cục chung của cả nhóm trên wiki. Các thành viên tới buổi hôm đó đều đạt tới 90% các user story của mình             |
+|          |             | -  **Nguyên** chưa đạt được tiến độ yêu cầu đã đề ra trong nhóm - Giải quyết conflict ở các user 3.1, 3.2, 3.3 Chỉnh sửa thành các user story sau. Cách giải quyết: tách 3.1.3 và 3.1.5 đưa xuống phần 3.3.        |
+|          |             | - Giải quyết conflict ở các user 3.1, 3.2, 3.3 Chỉnh sửa thành các user story sau. Cách giải quyết: tách 3.1.3 và 3.1.5 đưa xuống phần 3.3.      |
+|          |             | - Nhiệm vụ tối hôm đó, tạo page mục lục và cập nhật mục lục, từng thành viên vào cập nhật cho đúng với số trang của mình.  |
+| **7.**           | **15/05/2023**  | - tổng hợp các nhận xét của thầy về phần trình bày của nhóm            |
+|          |             | -  Chỉnh sửa lại milestone 1 cho phù hợp với các thành viên của nhóm. Thống nhất về milestone là quản lý sản phẩm, hai bên front-end và back-end tự phân công chia việc với nhau cho phù hợp với tiến độ của nhóm.  |
+|          |             | - Giải quyết conflict ở các user 3.1, 3.2, 3.3 Chỉnh sửa thành các user story sau. Cách giải quyết: tách 3.1.3 và 3.1.5 đưa xuống phần 3.3.      |
+|          |             | - Gợi ý tool để có thể hoàn thành giao diện lẹ: Vuetify, Figma.  |
+|          |             | - Thống nhất tạm thời ngưng làm wiki để code lên giao diện từ các giao diện đó có thể làm tiếp tục sơ đồ liên kết màn hình.|
+| **8.**           | **21/05/2023**  | - Kiểm tra tiến độ. Bên back-end đúng tiến độ như đã đề ra. Bên front-end chậm sơ với tiến độ. Phê bình các thành viên bên front-end và yêu cầu nhanh chóng đẩy mau tiến độ.        |
+|          |             | -  Nhận xét về bên front-end: Hưng có sự cố gắng tìm hiểu thông tin, Nguyên khá là im lặng, không đóng góp nhiều trong 2 tuần qua.  |
+|          |             | - Gợi ý sử dụng figma để thiết kế giao diện theo một template cố định. Giúp đỡ bên front-end fix bugs |
+|          |             | - **Nguyên trễ deadline hai lần**  |
 
