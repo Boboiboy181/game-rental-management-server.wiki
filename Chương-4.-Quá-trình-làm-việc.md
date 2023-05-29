@@ -34,8 +34,16 @@
 |          |             | - Giải quyết conflict ở các user 3.1, 3.2, 3.3 Chỉnh sửa thành các user story sau. Cách giải quyết: tách 3.1.3 và 3.1.5 đưa xuống phần 3.3.      |
 |          |             | - Gợi ý tool để có thể hoàn thành giao diện lẹ: Vuetify, Figma.  |
 |          |             | - Thống nhất tạm thời ngưng làm wiki để code lên giao diện từ các giao diện đó có thể làm tiếp tục sơ đồ liên kết màn hình.|
-| **8.**           | **21/05/2023**  | - Kiểm tra tiến độ. Bên back-end đúng tiến độ như đã đề ra. Bên front-end chậm sơ với tiến độ. Phê bình các thành viên bên front-end và yêu cầu nhanh chóng đẩy mau tiến độ.        |
+| **8.**           | **21/05/2023**  | - Kiểm tra tiến độ. Bên back-end đúng tiến độ như đã đề ra. Bên front-end chậm so với tiến độ. Phê bình các thành viên bên front-end và yêu cầu nhanh chóng đẩy mau tiến độ.        |
 |          |             | -  Nhận xét về bên front-end: Hưng có sự cố gắng tìm hiểu thông tin, Nguyên khá là im lặng, không đóng góp nhiều trong 2 tuần qua.  |
 |          |             | - Gợi ý sử dụng figma để thiết kế giao diện theo một template cố định. Giúp đỡ bên front-end fix bugs |
 |          |             | - **Nguyên trễ deadline hai lần**  |
+| **9.**           | **23/05/2023**  | - Đốc thúc bên front-end hoàn thành sản phẩm   |
+|          |             | -  Đặt ra milestone 2 và thống nhất việc cần làm trong milestone 2, đặt deadline là thứ 2 tuần sau  |
+|          |             | - Thống nhất lại base project của front-end |
+| **10.**           | **28/05/2023**  | - Kiểm tra tiến độ của hai bên.  |
+|          |             | -  Nhận xét đóng góp ý kiến về phần giao diện của sản phẩm  |
+|          |             | -  Vì bên front-end đang có chậm trễ so với milestone nên các thành viên thống nhất sẽ cố gắng giúp nhau hỗ trợ cho hoàn thành được milestone. |
+|          |             | -  Tiếp tục đề ra milestone cho tuần mới đó là xây dựng chức năng thuê sản phẩm. Deadline là thứ hai tuần sau. |
+
 
