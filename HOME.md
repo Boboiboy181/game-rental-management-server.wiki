@@ -50,7 +50,7 @@
 * **2.6 Với tư cách là chủ cửa hàng, tôi muốn cửa hàng của tôi có gói thuê theo tháng, khi mà người dùng đăng ký theo gói đó, thì khi mà người dùng đăng ký gói thuê đó, họ có thể thuê các game có trong gói thuê đó.**       
   * [**2.6.1 Yêu cầu chức năng 1: cho phép chủ cửa hàng thêm, xóa, sửa các gói thuê**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.6.1.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-1)
   * [**2.6.2 Yêu cầu chức năng 2: xem chi tiết gói thuê cho phép chủ cửa hàng xem chi tiết gói thuê từ giá gói thuê, thời gian của gói thuê(ngày khách hàng đăng ký và thời gian hết hạn) cũng như số lượng game khả dụng trong gói thuê**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.6.2.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-2)
-  * [**2.6.3 Yêu cầu chức năng 3: chi tiết gói thuê cho phép chủ cửa hàng xem chi tiết gói thuê từ giá gói thuê, thời gian của gói thuê(ngày khách hàng đăng ký và thời gian hết hạn) cũng như số lượng game khả dụng trong gói thuê**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.6.3.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-3)
+  * [**2.6.3 Yêu cầu chức năng 3: chi tiết gói thuê cho phép chủ cửa hàng xem chi tiết gói thuê từ giá gói thuê, thời gian của gói thuê(ngày khách hàng đăng ký và thời gian hết hạn), số lượng game khả dụng trong gói thuê**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.6.3.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-3)
   * [**2.6.4 Yêu cầu chức năng 4: khách hàng gia hạn gói thuê: cho phép khách hàng gia hạn thời gian thuê gói thuê.**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.6.4.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-4)     
 
 
