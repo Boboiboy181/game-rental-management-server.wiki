@@ -26,17 +26,20 @@
   * [**2.3.4 Yêu cầu chức năng 4: Tìm kiếm thông tin sản phẩm**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.3.4-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-4)
 
 * **2.4 Với tư cách là chủ cửa hàng, tôi muốn có thể dễ dàng xử lý các quy trình cho thuê, nhận phiếu đặt trước, nhận trả của khách hàng và có thể dễ dàng tính toán hóa đơn.**
+
   * **2.4.1 Các chức năng xử lý cho phiếu đặt trước**
     * [**2.4.1.1 Yêu cầu chức năng 1: Xem thông tin đặt trước sản phẩm**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.8.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-8)
     * [**2.4.1.2 Yêu cầu chức năng 2: Xóa phiếu đặt trước sản phẩm**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.16.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-16)
     * [**2.4.1.3 Yêu cầu chức năng 3: Tìm kiếm phiếu đặt trước**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.17.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-17)
+
   * **2.4.2 Các chức năng xử lý cho phiếu thuê**
     * [**2.4.2.1 Yêu cầu chức năng 1: Tạo phiếu thuê cho Khách hàng từ phiếu đặt trước**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.2.1-T%E1%BA%A1o-phi%E1%BA%BFu-thu%C3%AA-cho-kh%C3%A1ch-h%C3%A0ng-t%E1%BB%AB-phi%E1%BA%BFu-%C4%91%E1%BA%B7t-tr%C6%B0%E1%BB%9Bc)
     * [**2.4.2.2 Yêu cầu chức năng 2: Tạo phiếu thuê trực tiếp cho Khách hàng chưa có phiếu đặt trước**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.1-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-1)
     * [**2.4.2.3 Yêu cầu chức năng 3: Xóa phiếu thuê**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.3.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-3)
     * [**2.4.2.4 Yêu cầu chức năng 4: Sửa thông tin phiếu thuê**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.2-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-2)
     * [**2.4.2.5 Yêu cầu chức năng 5: Tìm kiếm phiếu thuê**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.9.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-9)
-    * [**2.4.2.6 Yêu cầu chức năng 6 (Sửa lại đường link): Xem chi tiết gói thuê**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.9.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-9)
+    * [**2.4.2.6 Yêu cầu chức năng 6 : Xem chi tiết phiếu thuê**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.2.6-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-6-:-Xem-chi-ti%E1%BA%BFt-phi%E1%BA%BFu-thu%C3%AA)
+
   * **2.4.3 Các chức năng xử lý cho phiếu trả**
     * [**2.4.3.1 Yêu cầu chức năng 1: Tạo phiếu trả từ phiếu thuê**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.4.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-4)
     * [**2.4.3.2 Yêu cầu chức năng 2: Xóa phiếu trả**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.6.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-6)
