@@ -64,7 +64,7 @@
 
 * **3.1 Với tư cách là khách hàng, tôi muốn xem các sản phẩm hiện có của cửa hàng**   
     *   [**3.1.1 Yêu cầu chức năng 1: Hiển thị danh sách các sản phẩm hiện có.**](https://github.com/Boboiboy181/game-rental-management-server/wiki/3.2.1-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-1)
-    *   [**3.1.2 Yêu cầu chức năng 2: Tìm kiếm sản phẩm.**](https://github.com/Boboiboy181/game-rental-management-server/wiki/3.2.3-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-3)   
+    *   [**3.1.2 Yêu cầu chức năng 2: Tìm kiếm sản phẩm.**](https://github.com/Boboiboy181/game-rental-management-server/wiki/3.1.2-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-2:-T%C3%ACm-ki%E1%BA%BFm-s%E1%BA%A3n-ph%E1%BA%A9m.)   
     *   [**3.1.3 Yêu cầu chức năng 3: Xem thông tin chi tiết sản phẩm.**](https://github.com/Boboiboy181/game-rental-management-server/wiki/3.1.3-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-3:-Xem-th%C3%B4ng-tin-chi-ti%E1%BA%BFt-s%E1%BA%A3n-ph%E1%BA%A9m.)   
 
 * **3.2 Với tư cách là khách hàng, tôi muốn có giỏ hàng để lưu trữ sản phẩm yêu thích và đặt trước sản phẩm.**   
