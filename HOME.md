@@ -8,7 +8,7 @@
   * [**1.4.1 Ứng dụng quản lý cửa hàng cho thuê video game**](https://github.com/Boboiboy181/game-rental-management-server/wiki/1.-Gi%E1%BB%9Bi-thi%E1%BB%87u-chung#141-%E1%BB%A9ng-d%E1%BB%A5ng-qu%E1%BA%A3n-l%C3%BD-c%E1%BB%ADa-h%C3%A0ng-cho-thu%C3%AA-video-game)
   * [**1.4.2 Website thương mại điện tử của cửa hàng**](https://github.com/Boboiboy181/game-rental-management-server/wiki/1.-Gi%E1%BB%9Bi-thi%E1%BB%87u-chung#142-website-th%C6%B0%C6%A1ng-m%E1%BA%A1i-%C4%91i%E1%BB%87n-t%E1%BB%AD-c%E1%BB%A7a-c%E1%BB%ADa-h%C3%A0ng)
 
-## Chương 2. Ứng dụng quản lý cửa hàng cho thuê video game
+## [Chương 2. Ứng dụng quản lý cửa hàng cho thuê video game](https://game-rental-management-client.vercel.app/)
 * **2.1 Với tư cách là chủ cửa hàng, tôi muốn ứng dụng có các tính năng bảo mật và chỉ có mình chủ cửa hàng có thể truy cập vào ứng dụng**
   * [**2.1.1 Yêu cầu chức năng 1: Đăng nhập và đăng xuất tài khoản**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.1.1-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-1)
   * [**2.1.2 Yêu cầu chức năng 2: Lấy lại mật khẩu**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.1.2-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-2)
@@ -60,7 +60,7 @@
   * [**2.5.4 Yêu cầu chức năng 4: Gia hạn gói thuê.**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.6.4.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-4) 
   * [**2.5.5 Yêu cầu chức năng 5: Tìm kiếm gói thuê.**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.5.5-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-5:-T%C3%ACm-ki%E1%BA%BFm-g%C3%B3i-thu%C3%AA.)       
 
-## Chương 3. Website thương mại điện tử của cửa hàng
+## [Chương 3. Website thương mại điện tử của cửa hàng](https://game-rental-management-client-dashboard.vercel.app/)
 
 * **3.1 Với tư cách là khách hàng, tôi muốn xem các sản phẩm hiện có của cửa hàng**   
     *   [**3.1.1 Yêu cầu chức năng 1: Hiển thị danh sách các sản phẩm hiện có.**](https://github.com/Boboiboy181/game-rental-management-server/wiki/3.2.1-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-1)
