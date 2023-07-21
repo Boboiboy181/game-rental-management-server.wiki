@@ -61,25 +61,22 @@
   * [**2.5.5 Yêu cầu chức năng 5: Tìm kiếm gói thuê.**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.5.5-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-5:-T%C3%ACm-ki%E1%BA%BFm-g%C3%B3i-thu%C3%AA.)       
 
 ## Chương 3. Website thương mại điện tử của cửa hàng
-* **3.1 Với tư cách là khách hàng, tôi muốn có thể lưu thông tin hồ sơ của tôi tại cửa hàng: đăng nhập, đăng ký, quản lý, theo dõi đơn đặt trước.**   
-  * [**3.1.1 Yêu cầu chức năng 1: Khách hàng có thể đăng nhập/ tạo mới tài khoản.**](https://github.com/Boboiboy181/game-rental-management-server/wiki/3.1.1-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-1)   
-  * [**3.1.2 Yêu cầu chức năng 2: Khách hàng có thể xem danh sách các sản phẩm có sẵn để thuê.**](https://github.com/Boboiboy181/game-rental-management-server/wiki/3.1.2-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-2)   
-  * [**3.1.3 Yêu cầu chức năng  3: Khách hàng có thể đặt trước các sản phẩm mà khách hàng muốn.**](https://github.com/Boboiboy181/game-rental-management-server/wiki/3.1.3-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-3)   
-* **3.2 Với tư cách là khách hàng, tôi muốn xem các sản phẩm đang có của cửa hàng.**   
-    *   [**3.2.1 Yêu cầu chức năng 1: Hệ thống cần hiển thị danh sách các sản phẩm hiện có của cửa hàng.**](https://github.com/Boboiboy181/game-rental-management-server/wiki/3.2.1-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-1)   
-    *   [**3.2.2 Yêu cầu chức năng 2: Phải có bộ lọc/sắp xếp sản phẩm.**](https://github.com/Boboiboy181/game-rental-management-server/wiki/3.2.2-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-2)   
-    *   [**3.2.3 Yêu cầu chức năng 3: Khách hàng có thể xem thông tin chi tiết về sản phẩm bằng cách nhấp vào tên hoặc hình ảnh của sản phẩm trong danh sách.**](https://github.com/Boboiboy181/game-rental-management-server/wiki/3.2.3-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-3)   
+
+* **3.1 Với tư cách là khách hàng, tôi muốn xem các sản phẩm hiện có của cửa hàng**   
+    *   [**3.1.1 Yêu cầu chức năng 1: Hiển thị danh sách các sản phẩm hiện có của cửa hàng.**](https://github.com/Boboiboy181/game-rental-management-server/wiki/3.2.1-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-1)
+    *   [**3.1.2 Yêu cầu chức năng 2: Tìm kiếm sản phẩm.(ĐỔI LINK)**](https://github.com/Boboiboy181/game-rental-management-server/wiki/3.2.1-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-1)   
+    *   [**3.1.3 Yêu cầu chức năng 3: Xem thông tin chi tiết sản phẩm.**](https://github.com/Boboiboy181/game-rental-management-server/wiki/3.2.3-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-3)   
+
+* **3.2 Với tư cách là khách hàng, tôi muốn có giỏ hàng để lưu trữ sản phẩm yêu thích và đặt trước sản phẩm.**   
+
     *   [**3.2.4 Yêu cầu chức năng 4: Khách hàng có thể tìm kiếm sản phẩm bằng cách nhập từ khóa.**](https://github.com/Boboiboy181/game-rental-management-server/wiki/3.2.4-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-4)   
     *   [**3.2.5 Yêu cầu chức năng 5: Khách hàng có thể xem số lượng sản phẩm có sẵn.**](https://github.com/Boboiboy181/game-rental-management-server/wiki/3.2.5-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-5)   
     *   [**3.2.6 Yêu cầu chức năng 6: Tích hợp chức năng yêu thích (thêm vào giỏ hàng).**](https://github.com/Boboiboy181/game-rental-management-server/wiki/3.2.6-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-6)   
 
-* **3.3 Với tư cách là khách hàng, tôi muốn có chức năng để đặt trước sản phẩm tại website để tôi có thể đến cửa hàng lấy thuê sau và xem các phương thức thanh toán mà cửa hàng hỗ trợ**
-    *   [**3.3.1 Yêu cầu chức năng 1: Hệ thống cần hiển thị danh sách các sản phẩm hiện có của cửa hàng.**](https://github.com/Boboiboy181/game-rental-management-server/wiki/3.3.1-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-1)
-    *   [**3.3.2 Yêu cầu chức năng 2: Hệ thống cần hiển thị thông tin chi tiết sản phẩm.**](https://github.com/Boboiboy181/game-rental-management-server/wiki/3.3.2-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-2)
-
-* **3.5 Với tư cách là khách hàng, tôi muốn xem lịch sử giao dịch và điểm thưởng tích lũy của tôi**
-    *   [**3.5.1 Yêu cầu chức năng 1: Chức năng xem lịch sử giao dịch.**](https://github.com/Boboiboy181/game-rental-management-server/wiki/3.5.1.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-1)
-    *   [**3.5.2 Yêu cầu chức năng 2: Chức năng xem điểm tích lũy.**](https://github.com/Boboiboy181/game-rental-management-server/wiki/3.5.2-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-2)
+* **3.3 ĐANG PHÁT TRIỂN**
+    * [**3.3.1 Yêu cầu chức năng 1: Chức năng đăng nhập/ tạo mới tài khoản.**](https://github.com/Boboiboy181/game-rental-management-server/wiki/3.1.1-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-1)   
+    * [**3.3.2 Yêu cầu chức năng 2: Chức năng xem lịch sử giao dịch.**](https://github.com/Boboiboy181/game-rental-management-server/wiki/3.5.1.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-1)
+    * [**3.3.3 Yêu cầu chức năng 3: Chức năng xem điểm tích lũy.**](https://github.com/Boboiboy181/game-rental-management-server/wiki/3.5.2-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-2)
 
 ## Chương 4. Quá trình làm việc
 * [**4.1 Phân chia công việc**](https://github.com/Boboiboy181/game-rental-management-server/wiki/Ch%C6%B0%C6%A1ng-4.-Qu%C3%A1-tr%C3%ACnh-l%C3%A0m-vi%E1%BB%87c#41-ph%C3%A2n-chia-c%C3%B4ng-vi%E1%BB%87c)
