@@ -37,10 +37,10 @@
     * [**2.4.4 Yêu cầu chức năng 4: Tạo phiếu trả**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.4.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-4)
     * [**2.4.6 Yêu cầu chức năng 6: Xóa phiếu trả**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.6.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-6)
     * [**2.4.10 Yêu cầu chức năng 10: Tìm kiếm phiếu trả**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.10-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-10)
-    * [**2.5.2 Yêu cầu chức năng 2:  Chủ cửa hàng có thể xem chi tiết phiếu trả mà chủ cửa hàng muốn xem**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.5.2-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-2)
+    * [**2.5.2 Yêu cầu chức năng 2:  Xem chi tiết phiếu trả**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.5.2-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-2)
+    * [**2.5.3 Yêu cầu chức năng 3: Tạo hóa đơn từ chi tiết phiếu trả**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.5.3.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-3)
     * [**2.4.7 Yêu cầu chức năng 7: Tính toán tự động**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.7-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-7)
-    * [**2.5.3 Yêu cầu chức năng 3: Chủ cửa hàng có thể tạo hóa đơn từ chi tiết phiếu trả**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.5.3.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-3)
-  )
+ 
   * **2.4.4 Các chức năng xử lý cho hóa đơn**
     * [**2.4.11 Yêu cầu chức năng 11: Chức năng theo dõi hóa đơn**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.11.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-11)
     * [**2.4.12 Yêu cầu chức năng 12: Tạo hóa đơn**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.12-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-12)
