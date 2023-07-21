@@ -39,13 +39,13 @@
     * [**2.4.2.4 Yêu cầu chức năng 4: Sửa thông tin phiếu thuê**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.2-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-2)
     * [**2.4.2.5 Yêu cầu chức năng 5: Tìm kiếm phiếu thuê**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.9.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-9)
     * [**2.4.2.6 Yêu cầu chức năng 6 : Xem chi tiết phiếu thuê**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.2.6-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-6-:-Xem-chi-ti%E1%BA%BFt-phi%E1%BA%BFu-thu%C3%AA)
+    * [**2.4.2.7 Yêu cầu chức năng 7: Tính toán tự động**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.7-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-7)
 
   * **2.4.3 Các chức năng xử lý cho phiếu trả**
     * [**2.4.3.1 Yêu cầu chức năng 1: Tạo phiếu trả từ phiếu thuê**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.4.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-4)
     * [**2.4.3.2 Yêu cầu chức năng 2: Xóa phiếu trả**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.6.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-6)
     * [**2.4.3.3 Yêu cầu chức năng 3: Tìm kiếm phiếu trả**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.10-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-10)
     * [**2.4.3.4 Yêu cầu chức năng 4:  Xem chi tiết phiếu trả**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.5.2-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-2)
-    * [**2.4.3.5 Yêu cầu chức năng 5: Tính toán tự động**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.7-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-7)
  
   * **2.4.4 Các chức năng xử lý cho hóa đơn**
     * [**2.4.4.1 Yêu cầu chức năng 1: Tạo hóa đơn từ chi tiết phiếu trả**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.5.3.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-3)
