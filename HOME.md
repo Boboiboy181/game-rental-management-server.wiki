@@ -27,33 +27,34 @@
 
 * **2.4 Với tư cách là chủ cửa hàng, tôi muốn có thể dễ dàng xử lý các quy trình cho thuê, nhận phiếu đặt trước, nhận trả của khách hàng và có thể dễ dàng tính toán hóa đơn.**
   * **2.4.1 Các chức năng xử lý cho phiếu đặt trước**
-    * [**2.4.1.1 Yêu cầu chức năng 8: Xem thông tin đặt trước sản phẩm**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.8.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-8)
-  * [**2.4.1 Yêu cầu chức năng 1: Tạo phiếu thuê**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.1-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-1)
-  * [**2.4.2 Yêu cầu chức năng 2: Chỉnh sửa phiếu thuê**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.2-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-2)
-  * [**2.4.3 Yêu cầu chức năng 3: Xóa phiếu thuê**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.3.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-3)
-  * [**2.4.4 Yêu cầu chức năng 4: Tạo phiếu trả**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.4.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-4)
-  * [**2.4.5 Yêu cầu chức năng 5: Chỉnh sửa phiếu trả**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.5.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-5)
-  * [**2.4.6 Yêu cầu chức năng 6: Xóa phiếu trả**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.6.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-6)
-  * [**2.4.7 Yêu cầu chức năng 7: Tính toán tự động**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.7-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-7)
-  * [**2.4.8 Yêu cầu chức năng 8: Xem thông tin đặt trước sản phẩm**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.8.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-8)
-  * [**2.4.9 Yêu cầu chức năng 9: Chức năng theo dõi phiếu thuê**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.9.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-9)
-  * [**2.4.10 Yêu cầu chức năng 10: Chức năng theo dõi phiếu trả**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.10-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-10)
+    * [**2.4.1.1 Yêu cầu chức năng 1: Xem thông tin đặt trước sản phẩm**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.8.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-8)
+  * **2.4.2 Các chức năng xử lý cho phiếu thuê**
+    * [**2.4.2.1 Yêu cầu chức năng 1: Tạo phiếu thuê**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.1-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-1)
+    * [**2.4.2.2 Yêu cầu chức năng 2: Chỉnh sửa phiếu thuê**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.2-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-2)
+    * [**2.4.2.3 Yêu cầu chức năng 3: Xóa phiếu thuê**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.3.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-3)
+    * [**2.4.2.4 Yêu cầu chức năng 9: Chức năng theo dõi phiếu thuê**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.9.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-9
+  * **2.4.3 Các chức năng xử lý cho phiếu trả**
+    * [**2.4.4 Yêu cầu chức năng 4: Tạo phiếu trả**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.4.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-4)
+    * [**2.4.5 Yêu cầu chức năng 5: Chỉnh sửa phiếu trả**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.5.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-5)
+    * [**2.4.6 Yêu cầu chức năng 6: Xóa phiếu trả**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.6.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-6)
+    * [**2.4.10 Yêu cầu chức năng 10: Chức năng theo dõi phiếu trả**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.10-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-10)
+    * [**2.5.2 Yêu cầu chức năng 2:  Chủ cửa hàng có thể xem chi tiết phiếu trả mà chủ cửa hàng muốn xem**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.5.2-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-2)
+    * [**2.4.7 Yêu cầu chức năng 7: Tính toán tự động**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.7-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-7)
+    * [**2.5.3 Yêu cầu chức năng 3: Chủ cửa hàng có thể tạo hóa đơn từ chi tiết phiếu trả**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.5.3.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-3)
+  )
+  * **2.4.4 Các chức năng xử lý cho hóa đơn**
   * [**2.4.11 Yêu cầu chức năng 11: Chức năng theo dõi hóa đơn**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.11.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-11)
   * [**2.4.12 Yêu cầu chức năng 12: Tạo hóa đơn**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.12-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-12)
   * [**2.4.13 Yêu cầu chức năng 13: Chỉnh sửa hóa đơn**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.13--Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-13)
   * [**2.4.14 Yêu cầu chức năng 14: Xóa hóa đơn**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.14-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-14)
   * [**2.4.15 Yêu cầu chức năng 15: Xem chi tiết hóa đơn**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.15-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-15)
   
-* **2.5 Với tư cách là chủ cửa hàng, tôi muốn xem và quản lý các phiếu trả của khách hàng.**
-  * [**2.5.1 Yêu cầu chức năng 1: Chủ cửa hàng có thể xem danh sách các phiếu trả và xóa phiếu trả đã chọn**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.5.1-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-1)
-  * [**2.5.2 Yêu cầu chức năng 2:  Chủ cửa hàng có thể xem chi tiết phiếu trả mà chủ cửa hàng muốn xem**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.5.2-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-2)
-  * [**2.5.3 Yêu cầu chức năng 3: Chủ cửa hàng có thể tạo hóa đơn từ chi tiết phiếu trả**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.5.3.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-3)
 
-* **2.6 Với tư cách là chủ cửa hàng, tôi muốn cửa hàng của tôi có gói thuê theo tháng, khi mà người dùng đăng ký theo gói đó, thì khi mà người dùng đăng ký gói thuê đó, họ có thể thuê các game có trong gói thuê đó.**       
-  * [**2.6.1 Yêu cầu chức năng 1: cho phép chủ cửa hàng thêm, xóa, sửa các gói thuê**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.6.1.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-1)
-  * [**2.6.2 Yêu cầu chức năng 2: xem chi tiết gói thuê cho phép chủ cửa hàng xem chi tiết gói thuê từ giá gói thuê, thời gian của gói thuê(ngày khách hàng đăng ký và thời gian hết hạn), số lượng game khả dụng trong gói thuê**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.6.2.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-2)
-  * [**2.6.3 Yêu cầu chức năng 3: chi tiết gói thuê cho phép chủ cửa hàng xem chi tiết gói thuê từ giá gói thuê, thời gian của gói thuê(ngày khách hàng đăng ký và thời gian hết hạn), số lượng game khả dụng trong gói thuê**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.6.3.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-3)
-  * [**2.6.4 Yêu cầu chức năng 4: khách hàng gia hạn gói thuê: cho phép khách hàng gia hạn thời gian thuê gói thuê.**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.6.4.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-4)     
+* **2.5 Với tư cách là chủ cửa hàng, tôi muốn cửa hàng của tôi có gói thuê theo tháng, khi mà người dùng đăng ký theo gói đó, thì khi mà người dùng đăng ký gói thuê đó, họ có thể thuê các game có trong gói thuê đó.**       
+  * [**2.5.1 Yêu cầu chức năng 1: cho phép chủ cửa hàng thêm, xóa, sửa các gói thuê**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.6.1.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-1)
+  * [**2.5.2 Yêu cầu chức năng 2: xem chi tiết gói thuê cho phép chủ cửa hàng xem chi tiết gói thuê từ giá gói thuê, thời gian của gói thuê(ngày khách hàng đăng ký và thời gian hết hạn), số lượng game khả dụng trong gói thuê**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.6.2.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-2)
+  * [**2.5.3 Yêu cầu chức năng 3: chi tiết gói thuê cho phép chủ cửa hàng xem chi tiết gói thuê từ giá gói thuê, thời gian của gói thuê(ngày khách hàng đăng ký và thời gian hết hạn), số lượng game khả dụng trong gói thuê**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.6.3.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-3)
+  * [**2.5.4 Yêu cầu chức năng 4: khách hàng gia hạn gói thuê: cho phép khách hàng gia hạn thời gian thuê gói thuê.**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.6.4.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-4)     
 
 
 ## Chương 3. Website thương mại điện tử của cửa hàng
