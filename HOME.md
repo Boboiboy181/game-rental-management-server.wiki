@@ -43,11 +43,11 @@
     * [**2.5.3 Yêu cầu chức năng 3: Chủ cửa hàng có thể tạo hóa đơn từ chi tiết phiếu trả**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.5.3.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-3)
   )
   * **2.4.4 Các chức năng xử lý cho hóa đơn**
-  * [**2.4.11 Yêu cầu chức năng 11: Chức năng theo dõi hóa đơn**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.11.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-11)
-  * [**2.4.12 Yêu cầu chức năng 12: Tạo hóa đơn**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.12-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-12)
-  * [**2.4.13 Yêu cầu chức năng 13: Chỉnh sửa hóa đơn**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.13--Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-13)
-  * [**2.4.14 Yêu cầu chức năng 14: Xóa hóa đơn**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.14-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-14)
-  * [**2.4.15 Yêu cầu chức năng 15: Xem chi tiết hóa đơn**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.15-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-15)
+    * [**2.4.11 Yêu cầu chức năng 11: Chức năng theo dõi hóa đơn**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.11.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-11)
+    * [**2.4.12 Yêu cầu chức năng 12: Tạo hóa đơn**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.12-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-12)
+    * [**2.4.13 Yêu cầu chức năng 13: Chỉnh sửa hóa đơn**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.13--Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-13)
+    * [**2.4.14 Yêu cầu chức năng 14: Xóa hóa đơn**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.14-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-14)
+    * [**2.4.15 Yêu cầu chức năng 15: Xem chi tiết hóa đơn**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.4.15-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-15)
   
 
 * **2.5 Với tư cách là chủ cửa hàng, tôi muốn cửa hàng của tôi có gói thuê theo tháng, khi mà người dùng đăng ký theo gói đó, thì khi mà người dùng đăng ký gói thuê đó, họ có thể thuê các game có trong gói thuê đó.**       
