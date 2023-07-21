@@ -69,7 +69,7 @@
     *   [**3.1.3 Yêu cầu chức năng 3: Xem thông tin chi tiết sản phẩm.**](https://github.com/Boboiboy181/game-rental-management-server/wiki/3.1.3-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-3:-Xem-th%C3%B4ng-tin-chi-ti%E1%BA%BFt-s%E1%BA%A3n-ph%E1%BA%A9m.)   
 
 * **3.2 Với tư cách là khách hàng, tôi muốn có giỏ hàng để lưu trữ sản phẩm yêu thích và đặt trước sản phẩm.**   
-    *   [**3.2.1 Yêu cầu chức năng 1: Thêm sản phẩm vào giỏ hàng.**](https://github.com/Boboiboy181/game-rental-management-server/wiki/3.2.6-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-6)   
+    *   [**3.2.1 Yêu cầu chức năng 1: Thêm sản phẩm vào giỏ hàng.**](https://github.com/Boboiboy181/game-rental-management-server/wiki/3.2.1_-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-1)  
     *   [**3.2.2 Yêu cầu chức năng 2: Xóa sản phẩm khỏi giỏ hàng.**](https://github.com/Boboiboy181/game-rental-management-server/wiki/3.2.2-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-2:-X%C3%B3a-s%E1%BA%A3n-ph%E1%BA%A9m-kh%E1%BB%8Fi-gi%E1%BB%8F-h%C3%A0ng.)   
     *   [**3.2.3 Yêu cầu chức năng 3: Gửi phiếu đặt trước.**](https://github.com/Boboiboy181/game-rental-management-server/wiki/3.2.3-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-3:-G%E1%BB%ADi-phi%E1%BA%BFu-%C4%91%E1%BA%B7t-tr%C6%B0%E1%BB%9Bc.)   
     *   [**3.2.4 Yêu cầu chức năng 4: Chọn số ngày thuê.**](https://github.com/Boboiboy181/game-rental-management-server/wiki/3.2.4-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-4:-Ch%E1%BB%8Dn-s%E1%BB%91-ng%C3%A0y-thu%C3%AA.)   
