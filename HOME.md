@@ -10,7 +10,7 @@
 
 ## Chương 2. Ứng dụng quản lý cửa hàng cho thuê video game
 * **2.1 Với tư cách là chủ cửa hàng, tôi muốn ứng dụng có các tính năng bảo mật và chỉ có mình chủ cửa hàng có thể truy cập vào ứng dụng**
-  * [**2.1.1 Yêu cầu chức năng 1: Đăng nhập tài khoản cho chủ**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.1.1-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-1)
+  * [**2.1.1 Yêu cầu chức năng 1: Đăng nhập và đăng xuất tài khoản cho chủ cửa hàng**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.1.1-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-1)
   * [**2.1.2 Yêu cầu chức năng 2: Lấy lại mật khẩu cho tài khoản của chủ**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.1.2-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-2)
 
 * **2.2 Với tư cách là chủ cửa hàng, tôi muốn theo dõi và quản lý về thông tin khách hàng**
