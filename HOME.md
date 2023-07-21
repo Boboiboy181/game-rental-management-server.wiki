@@ -7,7 +7,7 @@
 * [**1.4 Tóm tắt về đồ án**](https://github.com/Boboiboy181/game-rental-management-server/wiki/1.-Gi%E1%BB%9Bi-thi%E1%BB%87u-chung#14-t%C3%B3m-t%E1%BA%AFt-v%E1%BB%81-%C4%91%E1%BB%93-%C3%A1n)
   * [**1.4.1 Ứng dụng quản lý cửa hàng cho thuê video game**](https://github.com/Boboiboy181/game-rental-management-server/wiki/1.-Gi%E1%BB%9Bi-thi%E1%BB%87u-chung#141-%E1%BB%A9ng-d%E1%BB%A5ng-qu%E1%BA%A3n-l%C3%BD-c%E1%BB%ADa-h%C3%A0ng-cho-thu%C3%AA-video-game)
   * [**1.4.2 Website thương mại điện tử của cửa hàng**](https://github.com/Boboiboy181/game-rental-management-server/wiki/1.-Gi%E1%BB%9Bi-thi%E1%BB%87u-chung#142-website-th%C6%B0%C6%A1ng-m%E1%BA%A1i-%C4%91i%E1%BB%87n-t%E1%BB%AD-c%E1%BB%A7a-c%E1%BB%ADa-h%C3%A0ng)
-  * [**1.4.3 Sơ đồ liên kết màn hình**](https://github.com/Boboiboy181/game-rental-management-server/wiki/1.-Gi%E1%BB%9Bi-thi%E1%BB%87u-chung#142-website-th%C6%B0%C6%A1ng-m%E1%BA%A1i-%C4%91i%E1%BB%87n-t%E1%BB%AD-c%E1%BB%A7a-c%E1%BB%ADa-h%C3%A0ng)
+  * [**1.4.3 Sơ đồ liên kết màn hình**](https://github.com/Boboiboy181/game-rental-management-server/wiki/1.4.3-S%C6%A1-%C4%91%E1%BB%93-li%C3%AAn-k%E1%BA%BFt-m%C3%A0n-h%C3%ACnh)
 
 ## [Chương 2. Ứng dụng quản lý cửa hàng cho thuê video game](https://game-rental-management-client-dashboard.vercel.app/)
 * **2.1 Với tư cách là chủ cửa hàng, tôi muốn ứng dụng có các tính năng bảo mật và chỉ có mình chủ cửa hàng có thể truy cập vào ứng dụng**
