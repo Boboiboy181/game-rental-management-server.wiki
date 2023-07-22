@@ -62,7 +62,7 @@
   * [**2.5.4 Yêu cầu chức năng 4: Gia hạn gói thuê.**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.6.4.-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-4) 
   * [**2.5.5 Yêu cầu chức năng 5: Tìm kiếm gói thuê.**](https://github.com/Boboiboy181/game-rental-management-server/wiki/2.5.5-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-5:-T%C3%ACm-ki%E1%BA%BFm-g%C3%B3i-thu%C3%AA.)       
 
-## [Chương 3. Website thương mại điện tử của cửa hàng](https://game-rental-management-client.vercel.app/)
+## [Chương 3. Website thương mại điện tử của cửa hàng (https://game-rental-management-client.vercel.app/)](https://game-rental-management-client.vercel.app/)
 
 * **3.1 Với tư cách là khách hàng, tôi muốn xem các sản phẩm hiện có của cửa hàng**   
     *   [**3.1.1 Yêu cầu chức năng 1: Hiển thị danh sách các sản phẩm hiện có.**](https://github.com/Boboiboy181/game-rental-management-server/wiki/3.2.1-Y%C3%AAu-c%E1%BA%A7u-ch%E1%BB%A9c-n%C4%83ng-1)
