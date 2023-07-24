@@ -45,5 +45,27 @@
 |          |             | -  Nhận xét đóng góp ý kiến về phần giao diện của sản phẩm  |
 |          |             | -  Vì bên front-end đang có chậm trễ so với milestone nên các thành viên thống nhất sẽ cố gắng giúp nhau hỗ trợ cho hoàn thành được milestone. |
 |          |             | -  Tiếp tục đề ra milestone cho tuần mới đó là xây dựng chức năng thuê sản phẩm. Deadline là thứ hai tuần sau. |
+| **11.**           | **06/06/2023**  | Bên front-end vẫn đang chậm trễ so với bên BE. Nhắc nhở và thúc giục nhưng vẫn chưa có kết quả gì. Tiếp tục thống nhất milestone mới cho tuần tiếp theo là trả sản phẩm  |
+| **12.**           | **12/06/2023**  | Tiếp tục duy trì tiến độ bên BE nhưng FE vẫn chưa có tiến triển, tiếp tục nhắc nhở các thành viên bên BE và tiếp tục thống nhất để đề ra milestone tiếp theo liên quan đến hóa đơn và điểm thưởng|
+| **13.**           | **19/06/2023**  | Nhắc nhở và thống nhất gợi ý về các công cụ hỗ trợ cho FE là VueJS và Vuetify giúp hỗ trợ lập trình front-end. Bên BE tiếp tục hoàn thành milestone, FE vẫn bị nhắc nhở vì chưa có gì. Đặt ra hạn là t5 tới gửi demo về code FE|
+| **14.**           | **22/06/2023**  |  Xét duyệt demo về FE của các thành viên trong nhóm, Hiển thì ổn tuy chưa đẹp nhưng đủ dùng. Code của Hưng với Nguyên chạy vẫn còn lỗi nhiều. Nhận thấy không ổn, đổi sang ReactJs và AntDesign để làm dashboard|
+| **15.**           | **26/06/2023**  |  Sau khi đi báo cáo milestone cho thầy thì tổng hợp được một vài việc cần làm và bắt đầu phân công cho Hưng và Nguyên. Hưng làm giao diện phiếu trả, Nguyên phiếu thuê. Và để merge các branch customer, video game, pre-order vào trong react-ant|
+| **16.**           | **10/07/2023**  |  Sau hơn 1 tuần để ôn thi, thì mọi người họp lại để tổng hợp code và kiểm tra code của các task đã được giao trước đó. Thống nhất việc cần làm là chỉnh sửa wiki, phân task làm gói thuê cho Nguyên và Hưng. Bên cạnh đó Hải và Hiển sẽ tiếp tục chỉnh sửa database và chức năng tạo chứng từ cho phiếu trả và hóa đơn.|
+| **17.**           | **18/07/2023**  |  Sau vài ngày để cho mọi người chạy đồ án bên thương mại điện tử, thì họp hôm nay để check code của bên gói thuê, góp ý giao diện chi tiết gói thuê. Giao task về hóa đơn cho Hưng và Nguyên hạn là tối thứ 4|
+| **18.**           | **20/07/2023**  |  Chỉnh sửa code cho Hưng và Nguyên, thống nhất việc cần làm cho 2 ngày cuối cùng, tập trung chạy bên wiki cho đầy đủ và tiếp tục chỉnh code cho Hưng|
+| **19.**           | **21/07/2023** - Trưa |  Thống nhất về wiki cho Nguyên và Hiển, góp ý để chỉnh sửa wiki. Gặp nhiều rắc rối trong thứ tự đánh số thứ tự của wiki|
+| **20.**           | **21/07/2023** - Tối | Buổi họp cuối cùng để thống nhất về các chức năng, các thành viên tập trung lại để nghe nhóm trưởng phân tích về các chức năng để hiểu rõ hơn về các quy trình của ứng dụng|
+
+
+
+
+
+
+
+
+
+
+
+
 
 
